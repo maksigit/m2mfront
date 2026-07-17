@@ -1,0 +1,435 @@
+.main-slider-custom-pagination {
+  .container {
+    padding: 122px 15px 150px;
+
+    .fz16 {
+      color: $fifth-color;
+      text-transform: uppercase;
+      font-family: "Inter ExtraBold", sans-serif;
+      margin-bottom: 12px;
+      text-align: center;
+      letter-spacing: 0.14em;
+    }
+
+    .fz36 {
+      color: $fourth-color;
+      font-family: "Inter Bold", sans-serif;
+      margin-bottom: 60px;
+      text-align: center;
+
+      @media screen and (max-width: $tablets) {
+        margin-bottom: 25px;
+      }
+    }
+
+
+    .wrap-slider-desc {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .wrap-slider {
+        max-width: 612px;
+        width: 60%;
+
+        .slick-item {
+          padding: 0 10px;
+        }
+
+
+        .slick-dots {
+          bottom: -40px;
+
+          button {
+            &:before {
+              content: '';
+              height: 8px;
+              width: 24px;
+              background: #9FB6D0;
+              border-radius: 4px;
+              opacity: unset;
+            }
+          }
+
+          .slick-active {
+            button {
+              &:before {
+                background: $second-color;
+              }
+            }
+          }
+
+          li {
+            margin: 0 10px;
+          }
+        }
+      }
+
+      .slider-desc {
+        max-width: 600px;
+        padding-left: 15px;
+
+        li {
+          opacity: .5;
+          position: relative;
+          cursor: pointer;
+
+          .fz22 {
+            font-family: "Inter Bold", sans-serif;
+            color: $fourth-color;
+            margin-bottom: 15px;
+          }
+
+          .fz16 {
+            text-transform: unset;
+            text-align: left;
+            letter-spacing: unset;
+          }
+
+          &:not(:last-child) {
+            margin-bottom: 40px;
+          }
+
+          &:before {
+            height: 100%;
+            width: 4px;
+            background: $second-color;
+            border-radius: 2px;
+            position: absolute;
+            left: -15px;
+          }
+        }
+
+        .active-slider {
+          opacity: 1;
+
+          &:before {
+            content: '';
+          }
+        }
+      }
+
+      .slider-desc-without-action {
+        max-width: 616px;
+        padding-left: 10px;
+
+        .fz16 {
+          color: $fifth-color;
+          text-transform: uppercase;
+          font-family: "Inter ExtraBold", sans-serif;
+          margin-bottom: 12px;
+          text-align: left;
+          letter-spacing: unset;
+
+          &:nth-child(3) {
+            text-transform: unset;
+            font-family: "Inter Regular", sans-serif;
+            margin-bottom: 20px;
+          }
+        }
+
+        .fz36 {
+          color: $fourth-color;
+          font-family: "Inter Bold", sans-serif;
+          margin-bottom: 18px;
+          text-align: left;
+
+          @media screen and (max-width: $tablets) {
+            margin-bottom: 25px;
+          }
+        }
+
+        .single-btn {
+          width: max-content;
+
+          a {
+            color: $second-color;
+            text-align: center;
+            text-transform: unset;
+            font-family: "Inter SemiBold", sans-serif;
+            margin-bottom: 0;
+
+            &:hover {
+              color: $white-color;
+            }
+          }
+        }
+      }
+
+      @media screen and (max-width: $tablets) {
+        display: none;
+      }
+    }
+
+    .wrap-slider-mob {
+      display: none;
+
+      .slick-item {
+        max-width: 400px;
+        margin: auto;
+
+        .fz18, .fz16 {
+          max-width: 400px;
+          text-align: left;
+          margin: 12px auto 0;
+        }
+
+        .fz18 {
+          font-family: "Inter ExtraBold", sans-serif;
+          color: $fourth-color;
+        }
+
+        .fz16 {
+          font-family: "Inter Regular", sans-serif;
+          text-transform: unset;
+          color: $fifth-color;
+        }
+
+        &:not(:first-child) {
+          margin-top: 25px;
+        }
+
+        &:not(:last-child) {
+          border-bottom: 1px solid #DDEFFF;
+          padding-bottom: 25px;
+        }
+      }
+
+      @media screen and (max-width: $tablets) {
+        display: block;
+      }
+    }
+
+    @media screen and (max-width: $tablets) {
+      padding: 56px 15px;
+    }
+  }
+
+  &.with-revers {
+    .wrap-slider-desc {
+      flex-direction: row-reverse;
+
+      .slider-desc {
+        li {
+          display: flex;
+          align-items: center;
+
+          .wrap-svg {
+            width: 33px;
+            height: auto;
+          }
+
+          .fz22 {
+            font-family: "Inter Bold", sans-serif;
+            color: $fourth-color;
+            margin-bottom: 0;
+            padding-left: 15px;
+          }
+
+          &:last-child {
+            //opacity: 1;
+
+            a {
+              color: $second-color;
+
+              &:hover {
+                color: $white-color;
+              }
+            }
+          }
+
+          &:not(:last-child) {
+            margin-bottom: 28px;
+          }
+        }
+      }
+    }
+
+    .wrap-slider-mob {
+      display: none;
+
+      .slick-item {
+        max-width: 400px;
+        margin: auto;
+
+        .fz18, .wrap-svg {
+          max-width: 400px;
+          text-align: center;
+          margin: 12px auto 0;
+        }
+
+        .fz18 {
+          font-family: "Inter ExtraBold", sans-serif;
+          color: $fourth-color;
+        }
+
+        &:not(:first-child) {
+          margin-top: 25px;
+        }
+
+        &:not(:last-child) {
+          border-bottom: 1px solid #DDEFFF;
+          padding-bottom: 25px;
+        }
+      }
+
+      @media screen and (max-width: $tablets) {
+        display: block;
+      }
+    }
+  }
+}
+
+.slider-center-mode {
+
+  .container {
+    .fz16 {
+      font-family: "Inter ExtraBold", sans-serif;
+      color: $fifth-color;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .fz36 {
+      font-family: "Inter Bold", sans-serif;
+      color: $fourth-color;
+      max-width: 740px;
+      margin: 12px auto 64px;
+      text-align: center;
+    }
+
+
+    .slick-slider.center {
+      .slick-slide {
+        opacity: .6;
+        transition: .4s;
+        height: 100%;
+        min-height: 1px;
+
+        img {
+          transform: scale(.5);
+          transition: .4s;
+        }
+      }
+
+      .slick-item {
+        display: flex;
+        flex-direction: column;
+
+        .fz24 {
+          margin-top: 50px;
+          font-family: "Inter Bold", sans-serif;
+          text-align: center;
+          color: $fourth-color;
+          opacity: 0;
+          transition: .4s;
+        }
+
+        .fz16 {
+          margin-top: 14px;
+          font-family: "Inter Regular", sans-serif;
+          text-align: center;
+          color: $fifth-color;
+          letter-spacing: unset;
+          text-transform: unset;
+          opacity: 0;
+          transition: .4s;
+        }
+
+        .wrap-img {
+          border-radius: 10px;
+          position: relative;
+
+          img {
+            border-radius: 10px;
+          }
+        }
+
+        svg {
+          position: absolute;
+          bottom: 0;
+          left: 50%;
+          transform: translateX(-50%) translateY(-25%) scale(.8);
+          transition: .4s;
+        }
+      }
+
+      .slick-current {
+        opacity: 1;
+
+        .wrap-img {
+          border-radius: 10px;
+
+          img {
+            height: 100%;
+            transition: .4s;
+            transform: scale(1);
+            border-radius: 10px;
+            cursor: pointer;
+          }
+        }
+
+        svg {
+          transform: translateX(-50%) translateY(50%) scale(1);
+        }
+
+        .fz16, .fz24 {
+          opacity: 1;
+        }
+      }
+
+      .slick-dots {
+        bottom: -50px;
+
+        button {
+          &:before {
+            content: '';
+            height: 8px;
+            width: 24px;
+            background: #9FB6D0;
+            border-radius: 4px;
+            opacity: unset;
+          }
+        }
+
+        .slick-active {
+          button {
+            &:before {
+              background: $second-color;
+            }
+          }
+        }
+
+        li {
+          margin: 0 10px;
+        }
+      }
+    }
+  }
+
+}
+
+.wrap-slider-overflow {
+  margin-bottom: 30px;
+  border-bottom: 2px solid #E0E6EE;
+
+  .slick-track {
+    display: flex;
+    justify-content: space-between;
+
+    @media screen and (max-width: $tablets) {
+      display: block;
+    }
+  }
+
+  .fz14 {
+    padding: 15px 10px;
+    text-align: center;
+    cursor: pointer;
+    color: $fifth-color;
+    font-family: "Inter Medium", sans-serif;
+  }
+
+}
+

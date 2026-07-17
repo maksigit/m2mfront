@@ -1,0 +1,90 @@
+.main-banner {
+  height: 100vh;
+  position: relative;
+
+  .bg-section-video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .container {
+    padding: 184px 15px 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .wrap-title {
+      text-align: center;
+
+      .fz16 {
+        text-transform: uppercase;
+        color: #CDDDEB;
+        font-family: "Inter ExtraBold", sans-serif;
+        margin-bottom: 22px;
+        letter-spacing: 0.2em;
+      }
+
+      h1 {
+        text-align: center;
+        color: $white-color;
+        font-family: "Inter Bold", sans-serif;
+        margin-bottom: 19px;
+        letter-spacing: 0.05em;
+        text-shadow: 0 85px 80px rgba(2, 11, 21, 0.109051), 0 18.9859px 17.869px rgba(2, 11, 21, 0.160949), 0 5.65259px 5.32008px rgba(2, 11, 21, 0.27);
+      }
+
+      .fz18 {
+        color: #CDDDEB;
+        font-family: "Inter Regular", sans-serif;
+      }
+
+      .wrap-btn {
+        display: flex;
+        justify-content: center;
+        max-width: 750px;
+        margin: 60px auto 0;
+
+        .single-btn, .single-btn2 {
+          margin: 0 20px;
+
+          a {
+            font-family: "Inter SemiBold", sans-serif;
+            color: $white-color;
+          }
+        }
+
+        @media screen and (max-width: $tablets) {
+          flex-direction: column;
+
+          .single-btn2 {
+            margin-top: 28px;
+          }
+        }
+      }
+    }
+
+    .wrap-img {
+      filter: drop-shadow(0px 56px 80px rgba(2, 20, 46, 0.29)) drop-shadow(0px 23.3955px 33.4221px rgba(2, 20, 46, 0.208468)) drop-shadow(0px 12.5083px 17.869px rgba(2, 20, 46, 0.172871)) drop-shadow(0px 7.01207px 10.0172px rgba(2, 20, 46, 0.145)) drop-shadow(0px 3.72406px 5.32008px rgba(2, 20, 46, 0.117129)) drop-shadow(0px 1.54966px 2.21381px rgba(2, 20, 46, 0.0815322));
+
+      img {
+        display: block;
+      }
+
+      @media screen and (max-width: $tablets) {
+        display: none;
+      }
+    }
+
+    @media screen and (max-width: $tablets) {
+      padding: 128px 15px 15px;
+    }
+  }
+}
+

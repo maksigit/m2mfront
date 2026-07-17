@@ -1,0 +1,115 @@
+.main-privacy {
+  .privacy-banner {
+    .container {
+      padding: 180px 15px 128px;
+
+      @media screen and (max-width: $tablets) {
+        padding: 128px 15px 56px;
+      }
+    }
+
+    .fz16 {
+      color: $fifth-color;
+      text-transform: uppercase;
+      font-family: "Inter Bold", sans-serif;
+      margin-bottom: 20px;
+      text-align: center;
+      letter-spacing: 0.14em;
+    }
+
+    .fz36 {
+      color: $fourth-color;
+      font-family: "Inter Bold", sans-serif;
+      margin: auto;
+      text-align: center;
+      max-width: 864px;
+    }
+  }
+
+  .vertical-tabs {
+    .container {
+      padding-top: 30px;
+
+      .wrap-col {
+        display: flex;
+        justify-content: space-between;
+
+        .parent-anchor {
+          display: unset;
+          max-width: 341px;
+          padding-top: 90px;
+
+          @media screen and (max-width: $tablets) {
+            display: none;
+          }
+        }
+
+        .anchor-link {
+          position: sticky;
+          position:-webkit-sticky;
+          top: 150px;
+
+          li {
+            margin-bottom: 20px;
+            cursor: pointer;
+          }
+
+          a.active-anchor {
+            color: $fourth-color;
+            border-bottom: 4px solid $second-color;
+          }
+
+          .fz16 {
+            color: $fifth-color;
+            font-family: "Inter SemiBold", sans-serif;
+            border-bottom: 4px solid transparent;
+            padding-bottom: 14px;
+            transition: .4s;
+          }
+        }
+
+        .content-from-anchor {
+          max-width: 883px;
+
+          .wrap-anchor {
+              padding-top: 90px;
+
+            @media screen and (max-width: 1250px) {
+              padding-top: 50px;
+            }
+          }
+
+          .fz24 {
+            color: $fourth-color;
+            font-family: "Inter Bold", sans-serif;
+            margin-bottom: 24px;
+          }
+
+          .fz16 {
+            color: $fifth-color;
+            font-family: "Inter Regular", sans-serif;
+          }
+
+          @media screen and (max-width: 1250px) {
+            max-width: 700px;
+          }
+
+          @media screen and (max-width: 950px) {
+            max-width: 500px;
+          }
+
+          @media screen and (max-width: $tablets) {
+            max-width: unset;
+          }
+        }
+      }
+
+      @media screen and (max-width: $tablets) {
+        padding: 20px 15px 56px;
+      }
+    }
+  }
+}
+
+
+

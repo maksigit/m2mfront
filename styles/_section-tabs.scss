@@ -1,0 +1,143 @@
+.tabs {
+
+  .container {
+    .fz16 {
+      font-family: "Inter ExtraBold", sans-serif;
+      color: $fifth-color;
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      letter-spacing: 0.14em;
+    }
+
+    .fz36 {
+      font-family: "Inter Bold", sans-serif;
+      color: $fourth-color;
+      max-width: 885px;
+      margin: 12px auto 64px;
+      text-align: center;
+
+      @media screen and (max-width: $tablets) {
+        margin: 12px auto 12px;
+      }
+    }
+  }
+
+  .tabs-info-faq {
+
+    .fz16 {
+      text-align: left;
+      font-family: "Inter Regular", sans-serif;
+      color: $fifth-color;
+      text-transform: unset;
+      margin-bottom: 12px;
+      letter-spacing: unset;
+    }
+  }
+
+}
+
+.tabs-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .left-col {
+    max-width: 615px;
+    width: 60%;
+    padding-right: 10px;
+
+    .fz22 {
+      color: $fourth-color;
+      font-family: "Inter Bold", sans-serif;
+    }
+
+    .fz16 {
+      color: $fifth-color;
+      font-family: "Inter Regular", sans-serif;
+      text-align: left;
+      text-transform: unset;
+      margin: 18px 0 24px;
+      letter-spacing: unset;
+    }
+
+    a {
+      display: flex;
+      align-items: center;
+      color: $second-color;
+      font-family: "Inter Medium", sans-serif;
+
+      svg {
+        margin-left: 12px;
+      }
+    }
+  }
+
+  .wrap-img {
+    max-width: 605px;
+  }
+
+  @media screen and (max-width: $tablets) {
+    flex-direction: column-reverse;
+
+    .wrap-img {
+      margin-bottom: 22px;
+    }
+
+    .left-col {
+      width: 100%;
+    }
+  }
+}
+
+.active-office-title {
+  border-bottom: 4px solid #26b4fe;
+  color: #1a2e47!important;
+}
+
+.accordion {
+  border: none;
+  max-width: 800px;
+  margin: 50px auto 0;
+
+  .fz18 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    //background: $white-color;
+    color: $fourth-color;
+    font-family: "Inter Bold", sans-serif;
+    box-sizing: border-box;
+    padding: 22px 0;
+    position: relative;
+
+    span {
+      max-width: 600px;
+      width: fit-content;
+    }
+
+
+    &:before {
+      display: none;
+      color: $second-color;
+    }
+
+    &[aria-expanded='true'] {
+      svg {
+        transform: rotate(180deg);
+      }
+    }
+  }
+
+  @media screen and (max-width: $tablets) {
+    margin: 10px auto 0;
+  }
+}
+
+.accordion__item {
+  border-bottom: 1px solid #C5D0DF;
+  cursor: pointer;
+}
+
+
+

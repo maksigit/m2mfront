@@ -1,0 +1,36 @@
+version: '3.7'
+
+services:
+  frontend:
+    build: .
+    container_name: 'overseer-frontend'
+    volumes:
+    - .:/app
+    restart: on-failure
+    networks:
+      overseer-frontend-network:
+        aliases:
+          - frnt
+
+  nginx:
+    image: nginx
+    volumes:
+    - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+    - .:/usr/src/app
+    depends_on:
+      - frontend
+    networks:
+      overseer-frontend-network:
+    restart: always
+    env_file:
+      - .env
+    ports:
+    - ${PORT}:80
+
+
+
+
+
+
+networks:
+  overseer-frontend-network:

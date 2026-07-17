@@ -1,0 +1,207 @@
+.main-rate {
+  .rate {
+    .container {
+      padding: 180px 15px 128px;
+
+      .fz16 {
+        color: $fifth-color;
+        text-transform: uppercase;
+        font-family: "Inter ExtraBold", sans-serif;
+        margin-bottom: 20px;
+        text-align: center;
+        letter-spacing: 0.14em;
+      }
+
+      .fz36 {
+        color: $fourth-color;
+        font-family: "Inter Bold", sans-serif;
+        margin: auto;
+        text-align: center;
+        max-width: 750px;
+      }
+
+      .wrap-rate {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+
+        li {
+          width: 320px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          margin-top: 64px;
+
+          .wrap-svg {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            background: $white-color;
+            box-shadow: 0 2px 2px rgb(109 142 190 / 32%), 0 9px 16px rgb(109 142 190 / 18%);
+            border-radius: 8px;
+          }
+
+          .fz18 {
+            color: $fourth-color;
+            font-family: "Inter Bold", sans-serif;
+            margin: 24px 0;
+          }
+
+          .fz16 {
+            color: $fifth-color;
+            text-transform: unset;
+            font-family: "Inter Regular", sans-serif;
+            margin-bottom: 0;
+            text-align: center;
+            letter-spacing: unset;
+
+            &:nth-child(3) {
+              max-width: 270px;
+            }
+          }
+
+          .free {
+            color: $second-color;
+            text-transform: unset;
+            font-family: "Inter Bold", sans-serif;
+            text-align: center;
+            letter-spacing: unset;
+            margin: 19px 0;
+          }
+
+          .fz20 {
+            color: $second-color;
+            text-transform: unset;
+            font-family: "Inter Bold", sans-serif;
+            text-align: center;
+            letter-spacing: unset;
+            margin: 19px 0;
+          }
+
+          .single-btn2 {
+            .fz16 {
+              color: $white-color;
+              text-transform: unset;
+              font-family: "Inter SemiBold", sans-serif;
+              margin-bottom: 0;
+              text-align: center;
+              cursor: pointer;
+              letter-spacing: unset;
+              padding: 7px 5px;
+
+              &:hover {
+                color: $second-color;
+              }
+            }
+          }
+
+          &:not(:last-child) {
+            border-right: 1px solid #DEE7EE;
+          }
+
+          @media screen and (max-width: $tablets) {
+            margin: 0;
+            padding: 30px 0;
+
+            &:not(:last-child) {
+              border-right: none;
+              border-bottom: 1px solid #DEE7EE;
+            }
+          }
+        }
+      }
+
+      @media screen and (max-width: $tablets) {
+        padding: 128px 15px 56px;
+      }
+    }
+  }
+
+  .our-partners {
+    .fz16 {
+      font-family: "Inter ExtraBold", sans-serif;
+    }
+  }
+  .section-form {
+    .container {
+      .fz16 {
+        font-family: "Inter ExtraBold", sans-serif;
+      }
+    }
+  }
+
+  .section-form {
+
+
+    .fz16.regular {
+      color: $fifth-color;
+      text-transform: unset;
+      font-family: "Inter Regular", sans-serif;
+      margin-bottom: 0;
+      text-align: center;
+      letter-spacing: unset;
+      margin-top: 18px;
+    }
+
+    .container {
+      padding: 128px 15px;
+
+      .wrap-form-page-contacts {
+        margin-top: 44px;
+      }
+
+      @media screen and (max-width: $tablets) {
+        padding: 56px 15px;
+      }
+    }
+  }
+}
+
+.personal {
+  background: url("/bg-personal.svg") no-repeat center/cover;
+
+  .container {
+
+    .fz16 {
+      color: #CDDDEB;
+      text-transform: uppercase;
+      font-family: "Inter ExtraBold", sans-serif;
+      margin-bottom: 12px;
+      text-align: center;
+      letter-spacing: 0.14em;
+    }
+
+    .fz36 {
+      color: $white-color;
+      font-family: "Inter Bold", sans-serif;
+      margin-bottom: 12px;
+      text-align: center;
+    }
+
+    .wrap-hint {
+      margin-bottom: 60px;
+
+      .fz16 {
+        color: #CDDDEB;
+        text-transform: unset;
+        font-family: "Inter Regular", sans-serif;
+        text-align: center;
+        margin-bottom: 0;
+        letter-spacing: unset;
+      }
+    }
+
+    .single-btn2 {
+      .fz16 {
+        color: $white-color;
+        text-transform: unset;
+        font-family: "Inter SemiBold", sans-serif;
+        text-align: center;
+        margin-bottom: 0;
+        letter-spacing: unset;
+      }
+    }
+  }
+}

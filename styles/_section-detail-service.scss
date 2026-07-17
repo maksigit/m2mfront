@@ -1,0 +1,93 @@
+.main-detail {
+  border-top: unset;
+
+  .container {
+    padding: 0 15px 72px 15px;
+
+    .wrap-img {
+      filter: drop-shadow(0px 56px 80px rgba(109, 142, 190, 0.11)) drop-shadow(0px 23.3955px 33.4221px rgba(109, 142, 190, 0.079074)) drop-shadow(0px 12.5083px 17.869px rgba(109, 142, 190, 0.0655718)) drop-shadow(0px 7.01207px 10.0172px rgba(109, 142, 190, 0.055)) drop-shadow(0px 3.72406px 5.32008px rgba(109, 142, 190, 0.0444282)) drop-shadow(0px 1.54966px 2.21381px rgba(109, 142, 190, 0.030926));
+      img {
+        display: block;
+      }
+
+      @media screen and (max-width: $tablets) {
+        display: none;
+      }
+    }
+
+    .wrap-img.mobile {
+      max-width: 340px;
+      margin: auto;
+      display: none;
+      filter: drop-shadow(0px 56px 80px rgba(109, 142, 190, 0.11)) drop-shadow(0px 23.3955px 33.4221px rgba(109, 142, 190, 0.079074)) drop-shadow(0px 12.5083px 17.869px rgba(109, 142, 190, 0.0655718)) drop-shadow(0px 7.01207px 10.0172px rgba(109, 142, 190, 0.055)) drop-shadow(0px 3.72406px 5.32008px rgba(109, 142, 190, 0.0444282)) drop-shadow(0px 1.54966px 2.21381px rgba(109, 142, 190, 0.030926));
+
+      @media screen and (max-width: $tablets) {
+        display: block;
+      }
+    }
+
+    @media screen and (max-width: $tablets) {
+      margin-top: -17%;
+    }
+  }
+}
+
+.list-detail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 50px -15px 0;
+
+
+  li {
+    padding: 0 15px;
+
+    .wrap-detail {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 55px 20px 30px 20px;
+      width: 400px;
+      background: #FFFFFF;
+      box-shadow: 0 2px 2px rgba(109, 142, 190, 0.32), 0 9px 16px rgba(109, 142, 190, 0.18);
+      border-radius: 8px;
+      margin-top: 60px;
+      height: calc(100% - 60px);
+
+      .wrap-svg {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        position: absolute;
+        top: 0;
+        transform: translateY(-50%);
+        background: #FFFFFF;
+        box-shadow: 0 2px 2px rgba(109, 142, 190, 0.32), 0 9px 16px rgba(109, 142, 190, 0.18);
+        border-radius: 8px;
+      }
+
+      .fz22 {
+        font-family: "Inter Bold", sans-serif;
+        color: $fourth-color;
+        margin-bottom: 15px;
+      }
+
+      .fz16 {
+        color: $fifth-color;
+        text-align: center;
+      }
+      @media screen and (max-width: $tablets) {
+        width: 339px;
+      }
+    }
+
+    @media screen and (max-width: $tablets) {
+      padding: 0;
+    }
+  }
+}
+

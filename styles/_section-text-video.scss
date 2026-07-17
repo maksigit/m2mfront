@@ -1,0 +1,43 @@
+.main-text-video {
+  .container {
+    .wrap-col {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .fz36 {
+        font-family: "Inter Bold", sans-serif;
+        color: $fourth-color;
+        max-width: 576px;
+      }
+
+      .fz16 {
+        font-family: "Inter Regular", sans-serif;
+        color: $fifth-color;
+        max-width: 576px;
+      }
+
+      @media screen and (max-width: $tablets) {
+        flex-direction: column;
+
+        .fz36 {
+          margin-bottom: 28px;
+        }
+      }
+    }
+
+    .wrap-video {
+      margin-top: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @media screen and (max-width: $tablets) {
+        svg {
+          width: 58px;
+          height: 58px;
+        }
+      }
+    }
+  }
+}

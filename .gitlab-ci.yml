@@ -1,0 +1,43 @@
+stages: 
+  - update       
+  - build
+  - deploy
+
+update:
+  tags:
+    - overseer-ua
+  stage: update
+  script:
+    - cd /home/containers/overseer/overseer-frontend-main
+    - pwd
+    - git pull
+  only:
+  - redesign
+
+build:  
+  tags:
+    - overseer-ua 
+  stage: build
+  needs: ["update"]
+  script:
+    - echo "Compiling the code..."
+    - echo "Compile complete."
+    - cd /home/containers/overseer/overseer-frontend-main
+    - pwd
+    - docker-compose build
+  only:
+  - redesign
+
+deploy:   
+  stage: deploy 
+  tags:
+    - overseer-ua
+  needs: ["build"]
+  script:
+    - echo "Deploying application..."
+    - cd /home/containers/overseer/overseer-frontend-main
+    - docker-compose down
+    - docker-compose up -d
+    - echo "Application successfully deployed."
+  only:
+  - redesign
